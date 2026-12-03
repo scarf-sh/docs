@@ -16,7 +16,7 @@ Currently this guide contains:
 	6. What to do with companies identified by Scarf
 	7. Common ways to inject Scarf into existing sales/marketing activities 
 	8. Common ways for startups to build their first sales and marketing processes 
-2. How to use confidence intervals
+2. How to use confidence scores
 3. Best Practices to track multiple projects and packages
 	1. Handling different projects
 	2. Handling different versions
@@ -149,21 +149,23 @@ Social media platforms like [LinkedIn](https://www.linkedin.com/company/scarf-sh
 - Use social media to engage potential users, specifically for companies you identified
 - Integrate the scarf platform into your existing community activity to help nurture and guide potential users.
 
-## How to use confidence intervals
+<a id="how-to-use-confidence-intervals"></a>
+
+## How to use confidence scores
 
 In your Scarf dashboards you will often see a confidence flag associated with events and companies.
 
 ![Confidence.png](./assets/pics/user-guide/Medium_Confidence_Example.png)
 
-The confidence is a measurement of Scarf's confidence in the IP/metadata -> organization match for each event. Some of our metadata providers like Clearbit provide their own confidence scores and Scarf will take those into account, but we also account for what other providers say. We will make our own adjustments in many cases, for instance, if there is disagreement between the different data providers we use, or if we find irregularities in the metadata.
+The confidence is a measurement of Scarf's confidence in the IP/metadata -> organization match for each event. Some of our metadata providers like Clearbit provide their own confidence scores and Scarf will take those into account, but we also account for what other providers say. We will make our own adjustments in many cases, for instance, if there is disagreement between the different data providers we use, or if we find irregularities in the metadata. Confidence describes the strength of the evidence behind a match. It is not a probability that the match is correct.
 
-Confidence intervals have 2 data points associated with them. The first is the overall flag which is low (red), medium (yellow), and high (green) confidence. This gives you a quick way to associate high-probability matches with low ones. When looking into the flags, you will find a percent (%) of confidence associated with each company and event, and these percentages can be used to differentiate further which companies and events to prioritize.
+Confidence has 2 data points associated with it. The first is the overall flag which is low (red), medium (yellow), and high (green) confidence. This gives you a quick way to tell matches with stronger evidence from those with weaker evidence. When looking into the flags, you will find a confidence score associated with each company and event, shown as a percent (%) in the dashboard and as a number from 0 to 1 in raw exports. These scores can be used to differentiate further which companies and events to prioritize. A score is not a probability: 30% confidence does not mean a 30% chance that the match is correct.
 
 | Confidence | Description | How to Use |
 |------------| ----------- | ---------- |
-| Low        | Low confidence matches, based on available data we suspect these events are associated with this company, but can not be 100% sure.  | We do not recommend taking direct action on small numbers of low confidence matches.  Consider these to be very low quality leads, if leads at all. This data however is valuable if correlated with outside data for this organization.  For instance if you know this organization is active in the community or if you see multiple low confidence leads over the course of weeks or months from unique end points, this may indicate these are higher quality then our data suggests.  |
-| Medium     | These events have an above average chance of being from associated companies.  We have been able to match multiple checks in the metadata and our external providers have an above average confidence in their match.  |  Medium confidence matches should be considered second tier data, with leads being followed up after processing higher condfidence data. This data is valuable in enriching other data source and we would feel confident in using it for trends, analysis, and as part of a broader customer intelligence effort. In part of an ABM (account based marketing) strategy we would feel confident in using these matches correlated with a list of targeted accounts. This is also a good list of organizations for BDR and prospecting activities. |             
-| High     |  The events and organizations that have a high confidence interval mean that we have multiple high probability indicators of a match to an organization for these events. |  High confidence matches provide the highest quality data. We are confident in people using this data for their sales pipelines, lead scoring, etc. These records could be integrated into exsiting tools to give a complete picture of a customers journey |
+| Low        | Low confidence matches, based on available data we suspect these events are associated with this company, but can not be 100% sure.  | We do not recommend taking direct action on small numbers of low confidence matches.  A low confidence match can still be correct, so treat it as a lead to corroborate before acting on it. This data is especially valuable if correlated with outside data for this organization.  For instance if you know this organization is active in the community or if you see multiple low confidence leads over the course of weeks or months from unique end points, this may indicate these are higher quality than our data suggests.  |
+| Medium     | The evidence supports the match but leaves some uncertainty.  We have been able to match multiple checks in the metadata and our external providers have an above average confidence in their match.  |  Medium confidence matches should be considered second tier data, with leads being followed up after processing higher condfidence data. This data is valuable in enriching other data source and we would feel confident in using it for trends, analysis, and as part of a broader customer intelligence effort. In part of an ABM (account based marketing) strategy we would feel confident in using these matches correlated with a list of targeted accounts. This is also a good list of organizations for BDR and prospecting activities. |             
+| High     |  High confidence means that we have multiple strong indicators of a match to an organization for these events. |  High confidence matches provide the highest quality data. We are confident in people using this data for their sales pipelines, lead scoring, etc. These records could be integrated into exsiting tools to give a complete picture of a customers journey |
 
 
 <a id="MultiplePackages"></a>
