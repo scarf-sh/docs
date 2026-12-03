@@ -21,6 +21,8 @@ Confidence describes the strength of the evidence behind a company match. It doe
 - **Medium confidence** means the evidence supports the match but leaves some uncertainty.
 - **Low confidence** means the evidence is limited or conflicting. Treat these matches as leads for further review.
 
+Confidence is a score, not a probability. Parts of the Scarf dashboard show it as a High, Medium, or Low label, and raw [data exports](data-export.md) show it as a number from 0 to 1 in the `confidence` column. A value of 0.3 does not mean a 30% chance that the match is correct. A low-confidence match can still be correct. It means Scarf had limited or conflicting evidence to work with.
+
 Review repeated activity over time before drawing conclusions from a company match. A single event may come from a shared network, VPN, cloud provider, or a developer using a corporate connection for a personal project.
 
 ## Why matches can be wrong or incomplete
