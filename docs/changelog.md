@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-07
+
+- Scarf now adds a trailing `num_events` column to raw event CSV exports. Sum the column to reconcile source records with dashboard download totals; one Sonatype source record can represent multiple downloads. Update integrations that map CSV columns by position to account for the new trailing column.
+
+## 2026-11-30
+
+- Company Unlocks now processes up to 20,000 matching companies in the table's selected order. If you retry an interrupted request, Scarf uses the original selection and does not spend credits twice.
+
+## 2026-11-23
+
+- Analytics pages now keep the selected date range, granularity, saved filter, package or pixel scope, and tracking-pixel selection in the browser address. Copy the current URL to share the view; refreshing it or using Back and Forward restores the same view.
+- Company headquarters and event-origin country filters now suggest matching countries and common aliases while you type, with keyboard and touch selection. You can still enter a country as free-form text.
+
 ## 2026-10-29
 
 - **Better mobile-web usability.** We improved layouts across dashboards, analytics, and organization settings. On phones, you can browse readable category summaries, use filters and date controls, and manage invitations and exports without controls overflowing the screen. Scarf AI starts as a compact “Open chat” bar to leave more room for your analytics.
