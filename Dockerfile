@@ -2,7 +2,6 @@ FROM python
 RUN apt-get update
 RUN apt-get install -y graphviz
 RUN pip install mkdocs-material
-RUN pip install mkdocs-render-swagger-plugin
 RUN pip install mkdocs-i18n
 ADD ./ /src/
 WORKDIR /src

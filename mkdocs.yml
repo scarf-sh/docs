@@ -46,6 +46,7 @@ extra_javascript:
 # Docs Navigation
 nav:
 - Overview: index.md
+- API Docs: https://api-docs.scarf.sh/v2.html
 - Getting Started:
   - Getting Started Checklist: getting-started-checklist.md
   - Quick Start: quick-start.md
@@ -83,7 +84,6 @@ nav:
   - Data Export: data-export.md
   - Dependency Radar: dependency-radar.md
   - Webhooks: webhooks.md
-  - API Docs: https://api-docs.scarf.sh/v2.html
 - Help and Updates:
   - User Guide and Best Practices: user_best_practices.md
   - Troubleshooting: troubleshooting.md
@@ -118,5 +118,8 @@ extra:
 
 # Plugins
 plugins:
-  - render_swagger
   - search
+
+# External references are not indexed by MkDocs automatically.
+hooks:
+  - hooks/api_search.py

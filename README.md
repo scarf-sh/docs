@@ -23,6 +23,16 @@ pip install -r requirements.txt
 mkdocs serve
 ```
 
+### Validating API discovery
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+`hooks/api_search.py` adds the top-level external API Docs link to the generated
+search index, since MkDocs only indexes local pages by default. The API reference
+is maintained at https://api-docs.scarf.sh/v2.html, not in this repository.
+
 ### Deploy
 
 GitHub Actions are configured for this repository to deploy changes on every update to the master branch.
