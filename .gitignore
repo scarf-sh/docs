@@ -7,3 +7,5 @@ devenv.local.nix
 *direnv*
 .envrc
 
+# Python build/test artifacts
+__pycache__/
